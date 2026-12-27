@@ -7,7 +7,7 @@
 [![NuGet](https://img.shields.io/nuget/v/MVFC.DataX.Providers.SQS.svg)](https://www.nuget.org/packages/MVFC.DataX.Providers.SQS)
 [![Downloads](https://img.shields.io/nuget/dt/MVFC.DataX.Providers.SQS.svg)](https://www.nuget.org/packages/MVFC.DataX.Providers.SQS)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](../../LICENSE)
-![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010-blue)
+![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010%20%7C%2011-blue)
 
 Provider de fila (Amazon SQS) para o MVFC.DataX, implementando leitura e publicação usando a biblioteca oficial `AWSSDK.SQS`.
 

@@ -7,7 +7,7 @@
 [![NuGet](https://img.shields.io/nuget/v/MVFC.DataX.Resilience.svg)](https://www.nuget.org/packages/MVFC.DataX.Resilience)
 [![Downloads](https://img.shields.io/nuget/dt/MVFC.DataX.Resilience.svg)](https://www.nuget.org/packages/MVFC.DataX.Resilience)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](../../LICENSE)
-![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010-blue)
+![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010%20%7C%2011-blue)
 
 Extensões de resiliência para pipelines do MVFC.DataX, integrando-se com o `Microsoft.Extensions.Resilience` para fornecer tolerância a falhas robusta (retry, circuit breaker, timeout, rate limiting) nos gravadores de dados.
 

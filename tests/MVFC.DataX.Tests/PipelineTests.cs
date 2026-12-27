@@ -33,7 +33,7 @@ public sealed class PipelineTests : IAsyncLifetime
 
         var client = mockHttp.ToHttpClient();
         client.BaseAddress = new Uri("https://brasilapi.com.br/api");
-        var api = RestService.For<IBrasilApi>(client);
+        var api = RestService.ForGenerated<IBrasilApi>(client, TestHelpers.CreateRefitSettings());
 
         var reader = new HttpApiReader<Bank>(api.GetBanksAsync);
         var writer = new MongoWriter<BankInfo>(_mongo.GetConnectionString(), "testdb", "banks");

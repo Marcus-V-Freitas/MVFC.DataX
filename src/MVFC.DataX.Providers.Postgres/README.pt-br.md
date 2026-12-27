@@ -7,7 +7,7 @@
 [![NuGet](https://img.shields.io/nuget/v/MVFC.DataX.Providers.Postgres.svg)](https://www.nuget.org/packages/MVFC.DataX.Providers.Postgres)
 [![Downloads](https://img.shields.io/nuget/dt/MVFC.DataX.Providers.Postgres.svg)](https://www.nuget.org/packages/MVFC.DataX.Providers.Postgres)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](../../LICENSE)
-![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010-blue)
+![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010%20%7C%2011-blue)
 
 Provider do PostgreSQL para o MVFC.DataX, implementando leitura e escrita usando a biblioteca oficial `Npgsql`.
 

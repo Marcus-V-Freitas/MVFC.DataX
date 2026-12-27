@@ -7,7 +7,7 @@
 [![NuGet](https://img.shields.io/nuget/v/MVFC.DataX.Providers.FileSystem.svg)](https://www.nuget.org/packages/MVFC.DataX.Providers.FileSystem)
 [![Downloads](https://img.shields.io/nuget/dt/MVFC.DataX.Providers.FileSystem.svg)](https://www.nuget.org/packages/MVFC.DataX.Providers.FileSystem)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](../../LICENSE)
-![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010-blue)
+![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010%20%7C%2011-blue)
 
 Provider de arquivos para o MVFC.DataX. Atualmente implementa leitura e escrita de CSV (usando `CsvHelper`) e formato JSONL (JSON por linha).
 

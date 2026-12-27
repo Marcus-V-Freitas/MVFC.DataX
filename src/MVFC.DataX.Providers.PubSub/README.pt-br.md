@@ -7,7 +7,7 @@
 [![NuGet](https://img.shields.io/nuget/v/MVFC.DataX.Providers.PubSub.svg)](https://www.nuget.org/packages/MVFC.DataX.Providers.PubSub)
 [![Downloads](https://img.shields.io/nuget/dt/MVFC.DataX.Providers.PubSub.svg)](https://www.nuget.org/packages/MVFC.DataX.Providers.PubSub)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](../../LICENSE)
-![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010-blue)
+![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010%20%7C%2011-blue)
 
 Provider para mensageria no Google Cloud Pub/Sub do MVFC.DataX usando o pacote `Google.Cloud.PubSub.V1`.
 

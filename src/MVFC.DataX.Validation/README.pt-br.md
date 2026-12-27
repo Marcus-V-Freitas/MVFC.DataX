@@ -7,7 +7,7 @@
 [![NuGet](https://img.shields.io/nuget/v/MVFC.DataX.Validation.svg)](https://www.nuget.org/packages/MVFC.DataX.Validation)
 [![Downloads](https://img.shields.io/nuget/dt/MVFC.DataX.Validation.svg)](https://www.nuget.org/packages/MVFC.DataX.Validation)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](../../LICENSE)
-![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010-blue)
+![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010%20%7C%2011-blue)
 
 Provedor de validações para o `MVFC.DataX` provendo integração profunda com a popular biblioteca `FluentValidation`. Permite que você valide dados dinamicamente enquanto fluem no pipeline de forma asíncrona.
 

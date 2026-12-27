@@ -7,7 +7,7 @@
 [![NuGet](https://img.shields.io/nuget/v/MVFC.DataX.Pipeline.svg)](https://www.nuget.org/packages/MVFC.DataX.Pipeline)
 [![Downloads](https://img.shields.io/nuget/dt/MVFC.DataX.Pipeline.svg)](https://www.nuget.org/packages/MVFC.DataX.Pipeline)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](../../LICENSE)
-![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010-blue)
+![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010%20%7C%2011-blue)
 
 O motor principal de execução de Pipeline para o MVFC.DataX, fornecendo o `PipelineBuilder` para orquestração de fluxos de dados, lotes (batches) e tratamento de erros.
 

@@ -11,4 +11,17 @@ public static class TestHelpers
                 Name = bank.Name ?? string.Empty,
                 Code = bank.Code ?? 0
             };
+
+    public static RefitSettings CreateRefitSettings() =>
+        new()
+        {
+            ContentSerializer = new SystemTextJsonContentSerializer(new JsonSerializerOptions(JsonSerializerDefaults.Web)
+            {
+                TypeInfoResolver = new DefaultJsonTypeInfoResolver(),
+                Converters =
+                {
+                    new JsonStringEnumConverter(JsonNamingPolicy.CamelCase),
+                },
+            })
+        };
 }

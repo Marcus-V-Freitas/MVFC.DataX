@@ -1,4 +1,7 @@
-﻿namespace MVFC.DataX.Tests;
+﻿using System.Text.Json.Serialization;
+using System.Text.Json.Serialization.Metadata;
+
+namespace MVFC.DataX.Tests;
 
 public sealed class HttpReaderTests
 {
@@ -14,7 +17,7 @@ public sealed class HttpReaderTests
 
         var client = mockHttp.ToHttpClient();
         client.BaseAddress = new Uri("https://brasilapi.com.br/api");
-        var api = RestService.For<IBrasilApi>(client);
+        var api = RestService.ForGenerated<IBrasilApi>(client, TestHelpers.CreateRefitSettings());
 
         var reader = new HttpApiReader<Bank>(api.GetBanksAsync);
 
@@ -37,7 +40,7 @@ public sealed class HttpReaderTests
 
         var client = mockHttp.ToHttpClient();
         client.BaseAddress = new Uri("https://brasilapi.com.br/api");
-        var api = RestService.For<IBrasilApi>(client);
+        var api = RestService.ForGenerated<IBrasilApi>(client, TestHelpers.CreateRefitSettings());
 
         var reader = new HttpApiReader<Bank>(api.GetBanksAsync);
 

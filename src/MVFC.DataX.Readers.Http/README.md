@@ -7,7 +7,7 @@
 [![NuGet](https://img.shields.io/nuget/v/MVFC.DataX.Readers.Http.svg)](https://www.nuget.org/packages/MVFC.DataX.Readers.Http)
 [![Downloads](https://img.shields.io/nuget/dt/MVFC.DataX.Readers.Http.svg)](https://www.nuget.org/packages/MVFC.DataX.Readers.Http)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](../../LICENSE)
-![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010-blue)
+![Platform](https://img.shields.io/badge/.NET-9%20%7C%2010%20%7C%2011-blue)
 
 HTTP API Reader for MVFC.DataX. Seamlessly read bulk JSON arrays or use modern `IAsyncEnumerable<T>` streaming API integrations from your Data Pipelines.
 
